@@ -1,0 +1,19 @@
+name: EmperorWelcome
+version: '${version}'
+main: me.brofan11.emperorWelcome.EmperorWelcome
+api-version: '1.21'
+authors: [BroFan11]
+
+commands:
+  welcome:
+    description: Manage welcome messages
+    usage: /<command> <setprefix|setsuffix|preview|reset|reload>
+    aliases: [emperorwelcome]
+
+permissions:
+  emperorwelcome.use:
+    description: Allows using welcome commands (setprefix, setsuffix, preview, reset)
+    default: op
+  emperorwelcome.admin:
+    description: Allows reloading the config
+    default: op

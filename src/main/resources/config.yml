@@ -1,0 +1,8 @@
+# EmperorWelcome Configuration
+
+# Enable or disable the update checker on startup
+update-checker: true
+
+# Your SpigotMC resource ID (set this after uploading to SpigotMC)
+# Leave as 0 to disable the update checker
+spigot-resource-id: 0
