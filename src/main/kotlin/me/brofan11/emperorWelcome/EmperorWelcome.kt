@@ -33,7 +33,7 @@ class EmperorWelcome : JavaPlugin() {
         server.pluginManager.registerEvents(JoinListener(this), this)
 
         if (config.getBoolean("update-checker", true)) {
-            UpdateChecker(this, config.getInt("spigot-resource-id", 0)).checkForUpdate()
+            UpdateChecker(this).checkForUpdates()
         }
 
         logger.info("EmperorWelcome enabled!")
